@@ -1,0 +1,162 @@
+{
+  "app": {
+    "title": "इंटरैक्टिव आवर्त सारणी",
+    "subtitle": "स्मार्ट फिल्टर, लर्निंग मोड और डेटा विज़ुअलाइज़ेशन के साथ तत्वों का अन्वेषण करें"
+  },
+  "nav": {
+    "home": "होम",
+    "periodicTable": "आवर्त सारणी",
+    "quiz": "क्विज़",
+    "flashcards": "फ्लैशकार्ड",
+    "visualizations": "विज़ुअलाइज़ेशन",
+    "login": "लॉगिन",
+    "register": "रजिस्टर",
+    "profile": "प्रोफाइल",
+    "logout": "लॉगआउट"
+  },
+  "home": {
+    "hero": {
+      "title": "तत्वों का अन्वेषण करें",
+      "subtitle": "आवर्त सारणी के माध्यम से एक इंटरैक्टिव यात्रा",
+      "cta": "अन्वेषण शुरू करें"
+    },
+    "features": {
+      "title": "विशेषताएँ",
+      "interactive": {
+        "title": "इंटरैक्टिव आवर्त सारणी",
+        "description": "विस्तृत जानकारी और इंटरैक्टिव विशेषताओं के साथ तत्वों का अन्वेषण करें"
+      },
+      "quiz": {
+        "title": "क्विज़ मोड",
+        "description": "तत्व गुणों पर क्विज़ के साथ अपने ज्ञान का परीक्षण करें"
+      },
+      "flashcards": {
+        "title": "फ्लैशकार्ड लर्निंग",
+        "description": "इंटरैक्टिव फ्लैशकार्ड का उपयोग करके तत्वों का अध्ययन करें"
+      },
+      "visualizations": {
+        "title": "डेटा विज़ुअलाइज़ेशन",
+        "description": "इंटरैक्टिव चार्ट के साथ तत्व गुणों और रुझानों को विज़ुअलाइज़ करें"
+      }
+    }
+  },
+  "periodicTable": {
+    "search": "तत्व खोजें...",
+    "filters": {
+      "title": "फिल्टर",
+      "group": "समूह",
+      "period": "आवर्त",
+      "category": "श्रेणी",
+      "state": "अवस्था",
+      "reset": "फिल्टर रीसेट करें"
+    },
+    "categories": {
+      "alkaliMetal": "क्षारीय धातु",
+      "alkalineEarthMetal": "क्षारीय मृदा धातु",
+      "transitionMetal": "संक्रमण धातु",
+      "postTransitionMetal": "पोस्ट-संक्रमण धातु",
+      "metalloid": "उपधातु",
+      "nonmetal": "अधातु",
+      "halogen": "हैलोजन",
+      "nobleGas": "नोबल गैस",
+      "lanthanide": "लैंथेनाइड",
+      "actinide": "एक्टिनाइड"
+    },
+    "states": {
+      "solid": "ठोस",
+      "liquid": "तरल",
+      "gas": "गैस"
+    },
+    "elementDetails": {
+      "atomicNumber": "परमाणु संख्या",
+      "atomicMass": "परमाणु द्रव्यमान",
+      "category": "श्रेणी",
+      "group": "समूह",
+      "period": "आवर्त",
+      "block": "ब्लॉक",
+      "state": "अवस्था",
+      "electronConfiguration": "इलेक्ट्रॉन विन्यास",
+      "electronegativity": "विद्युतऋणात्मकता",
+      "atomicRadius": "परमाणु त्रिज्या",
+      "ionizationEnergy": "आयनीकरण ऊर्जा",
+      "density": "घनत्व",
+      "meltingPoint": "गलनांक",
+      "boilingPoint": "क्वथनांक",
+      "discoveryYear": "खोज का वर्ष",
+      "discoveredBy": "किसके द्वारा खोजा गया"
+    }
+  },
+  "quiz": {
+    "title": "तत्व क्विज़",
+    "start": "क्विज़ शुरू करें",
+    "next": "अगला प्रश्न",
+    "submit": "उत्तर जमा करें",
+    "finish": "क्विज़ समाप्त करें",
+    "score": "आपका स्कोर: {{score}}%",
+    "correct": "सही!",
+    "incorrect": "गलत!",
+    "tryAgain": "पुनः प्रयास करें",
+    "loading": "प्रश्न लोड हो रहे हैं..."
+  },
+  "flashcards": {
+    "title": "तत्व फ्लैशकार्ड",
+    "start": "सीखना शुरू करें",
+    "next": "अगला कार्ड",
+    "previous": "पिछला कार्ड",
+    "flip": "कार्ड पलटें",
+    "loading": "फ्लैशकार्ड लोड हो रहे हैं..."
+  },
+  "visualizations": {
+    "title": "तत्व डेटा विज़ुअलाइज़ेशन",
+    "atomicRadius": "परमाणु त्रिज्या बनाम समूह",
+    "electronegativity": "आवर्तों में विद्युतऋणात्मकता प्रवृत्ति",
+    "elementTypes": "तत्व प्रकारों का वितरण",
+    "loading": "डेटा लोड हो रहा है..."
+  },
+  "auth": {
+    "login": {
+      "title": "लॉगिन",
+      "email": "ईमेल",
+      "password": "पासवर्ड",
+      "submit": "लॉगिन",
+      "noAccount": "खाता नहीं है?",
+      "register": "यहां रजिस्टर करें"
+    },
+    "register": {
+      "title": "रजिस्टर",
+      "username": "यूजरनेम",
+      "email": "ईमेल",
+      "password": "पासवर्ड",
+      "confirmPassword": "पासवर्ड की पुष्टि करें",
+      "submit": "रजिस्टर",
+      "haveAccount": "पहले से ही खाता है?",
+      "login": "यहां लॉगिन करें"
+    }
+  },
+  "profile": {
+    "title": "उपयोगकर्ता प्रोफाइल",
+    "preferences": {
+      "title": "प्राथमिकताएँ",
+      "theme": "थीम",
+      "language": "भाषा",
+      "save": "प्राथमिकताएँ सहेजें"
+    },
+    "quizHistory": {
+      "title": "क्विज़ इतिहास",
+      "date": "तारीख",
+      "score": "स्कोर",
+      "type": "प्रकार",
+      "noHistory": "अभी तक कोई क्विज़ इतिहास नहीं"
+    }
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "error": "एक त्रुटि हुई",
+    "retry": "पुनः प्रयास करें",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "close": "बंद करें",
+    "yes": "हां",
+    "no": "नहीं"
+  }
+}

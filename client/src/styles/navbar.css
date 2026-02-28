@@ -1,0 +1,388 @@
+/* Navbar animations and styles */
+
+/* Enhanced underline animation for desktop nav links */
+.nav-link {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 3px;
+  bottom: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: currentColor;
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+.nav-link:hover::after,
+.nav-link:focus::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Active nav link styling */
+.nav-link.active {
+  font-weight: 600;
+}
+
+/* Enhanced glow effect for buttons on hover */
+.glow-on-hover:hover {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.6);
+}
+
+/* Pulse animation for notifications or indicators */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.pulse {
+  animation: pulse 2s infinite;
+}
+
+/* Slide down animation for dropdown menus */
+@keyframes slideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-down {
+  animation: slideDown 0.3s ease forwards;
+}
+
+/* Fade in animation for mobile menu */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease forwards;
+}
+
+/* Scale animation for mobile menu items */
+@keyframes scaleIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.scale-in {
+  animation: scaleIn 0.3s ease forwards;
+}
+
+/* Staggered animation for mobile menu items */
+.stagger-item-1 { animation-delay: 0.05s; }
+.stagger-item-2 { animation-delay: 0.1s; }
+.stagger-item-3 { animation-delay: 0.15s; }
+.stagger-item-4 { animation-delay: 0.2s; }
+.stagger-item-5 { animation-delay: 0.25s; }
+.stagger-item-6 { animation-delay: 0.3s; }
+
+/* Enhanced Navbar background transition with gradient */
+.navbar-transparent {
+  background: linear-gradient(to right, rgba(255, 255, 255, 0.95), rgba(249, 250, 251, 0.95));
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid rgba(229, 231, 235, 0.5);
+  transition: all 0.3s ease;
+  /* Ensure all items are visible */
+  color: #4B5563; /* text-gray-700 */
+}
+
+.navbar-solid {
+  background: linear-gradient(to right, rgba(255, 255, 255, 1), rgba(249, 250, 251, 1));
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid rgba(229, 231, 235, 0.8);
+  transition: all 0.3s ease;
+}
+
+/* Dark mode styles with enhanced gradients */
+.dark .navbar-transparent {
+  background: linear-gradient(to right, rgba(31, 41, 55, 0.95), rgba(17, 24, 39, 0.95));
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid rgba(55, 65, 81, 0.5);
+  /* Ensure all items are visible in dark mode */
+  color: #E5E7EB; /* text-gray-200 - brighter for better visibility */
+}
+
+.dark .navbar-solid {
+  background: linear-gradient(to right, rgba(31, 41, 55, 1), rgba(17, 24, 39, 1));
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid rgba(55, 65, 81, 0.8);
+  color: #E5E7EB; /* text-gray-200 */
+}
+
+/* Ensure text is visible in dark mode with improved contrast */
+.dark .navbar-transparent .nav-link,
+.dark .navbar-solid .nav-link {
+  color: #E5E7EB; /* text-gray-200 - brighter for better visibility */
+}
+
+.dark .navbar-transparent .nav-link:hover,
+.dark .navbar-solid .nav-link:hover,
+.dark .navbar-transparent .nav-link.active,
+.dark .navbar-solid .nav-link.active {
+  color: #93C5FD; /* text-blue-300 - brighter blue for better visibility */
+}
+
+.dark .navbar-transparent button,
+.dark .navbar-transparent a:not(.nav-link):not(.logo-spin),
+.dark .navbar-solid button,
+.dark .navbar-solid a:not(.nav-link):not(.logo-spin) {
+  color: #E5E7EB; /* text-gray-200 */
+}
+
+.dark .navbar-transparent button:hover,
+.dark .navbar-transparent a:not(.nav-link):not(.logo-spin):hover,
+.dark .navbar-solid button:hover,
+.dark .navbar-solid a:not(.nav-link):not(.logo-spin):hover {
+  background-color: rgba(75, 85, 99, 0.8); /* bg-gray-600 with opacity - lighter for better visibility */
+  color: #F9FAFB; /* text-gray-50 */
+}
+
+/* Special case for home page with gradient background */
+.home-page.navbar-transparent {
+  background: linear-gradient(to right, rgba(255, 255, 255, 0.95), rgba(249, 250, 251, 0.95));
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid rgba(229, 231, 235, 0.5);
+}
+
+/* Special text colors for home page - ensure visibility */
+.home-page.navbar-transparent .nav-link {
+  color: #4B5563; /* text-gray-700 */
+  font-weight: 500;
+}
+
+.home-page.navbar-transparent .nav-link:hover,
+.home-page.navbar-transparent .nav-link.active {
+  color: #2563EB; /* text-blue-600 */
+}
+
+.home-page.navbar-transparent button,
+.home-page.navbar-transparent a:not(.nav-link):not(.logo-spin) {
+  color: #4B5563; /* text-gray-700 */
+}
+
+.home-page.navbar-transparent button:hover,
+.home-page.navbar-transparent a:not(.nav-link):not(.logo-spin):hover {
+  background-color: rgba(243, 244, 246, 0.8); /* bg-gray-100 with opacity */
+  color: #1F2937; /* text-gray-800 */
+}
+
+/* Dark mode adjustments for home page */
+.dark .home-page.navbar-transparent {
+  background: linear-gradient(to right, rgba(31, 41, 55, 0.95), rgba(17, 24, 39, 0.95));
+  border-bottom: 1px solid rgba(55, 65, 81, 0.5);
+}
+
+.dark .home-page.navbar-transparent .nav-link {
+  color: #E5E7EB; /* text-gray-200 - brighter for better visibility */
+  font-weight: 500;
+}
+
+.dark .home-page.navbar-transparent .nav-link:hover,
+.dark .home-page.navbar-transparent .nav-link.active {
+  color: #93C5FD; /* text-blue-300 - brighter for better visibility */
+}
+
+.dark .home-page.navbar-transparent button,
+.dark .home-page.navbar-transparent a:not(.nav-link):not(.logo-spin) {
+  color: #E5E7EB; /* text-gray-200 */
+}
+
+.dark .home-page.navbar-transparent button:hover,
+.dark .home-page.navbar-transparent a:not(.nav-link):not(.logo-spin):hover {
+  background-color: rgba(75, 85, 99, 0.8); /* bg-gray-600 with opacity - lighter for better visibility */
+  color: #F9FAFB; /* text-gray-50 */
+}
+
+/* Simplified Logo/Title hover effects */
+.logo-spin:hover {
+  transform: scale(1.05);
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+}
+
+/* Title hover effects - simplified */
+.logo-title {
+  position: relative;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+  border-radius: 0.375rem;
+}
+
+.logo-title:hover {
+  transform: translateY(-2px);
+  background-color: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  text-shadow: 0 0 8px rgba(59, 130, 246, 0.6);
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.2);
+}
+
+.dark .logo-title:hover {
+  background-color: rgba(96, 165, 250, 0.1);
+  border: 1px solid rgba(96, 165, 250, 0.3);
+  text-shadow: 0 0 8px rgba(96, 165, 250, 0.6);
+}
+
+/* Enhanced Button hover effects */
+.btn-hover-effect {
+  transition: all 0.3s ease;
+}
+
+.btn-hover-effect:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Mobile menu animation */
+.mobile-menu-enter {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease, opacity 0.3s ease;
+}
+
+.mobile-menu-enter-active {
+  max-height: 1000px;
+  opacity: 1;
+}
+
+.mobile-menu-exit {
+  max-height: 1000px;
+  opacity: 1;
+  overflow: hidden;
+  transition: max-height 0.5s ease, opacity 0.3s ease;
+}
+
+.mobile-menu-exit-active {
+  max-height: 0;
+  opacity: 0;
+}
+
+/* Enhanced mobile menu styling */
+.mobile-menu {
+  border-top: 1px solid rgba(229, 231, 235, 0.8);
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  overflow: hidden;
+}
+
+.dark .mobile-menu {
+  border-top: 1px solid rgba(55, 65, 81, 0.8);
+}
+
+/* Navbar item visibility enforcement */
+.navbar-item {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition: transform 0.3s ease, color 0.3s ease !important;
+}
+
+/* Ensure all navbar items are visible */
+.navbar-transparent *,
+.navbar-solid * {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Highlight current page in navbar */
+.nav-link[aria-current="page"]::after {
+  width: 100%;
+}
+
+/* Ensure login and register buttons are always visible */
+a[href="/login"],
+a[href="/register"] {
+  opacity: 1 !important;
+  visibility: visible !important;
+  position: relative;
+  z-index: 10 !important;
+  display: flex !important;
+  align-items: center !important;
+  color: white !important;
+}
+
+/* Special styling for login button */
+a[href="/login"] {
+  background-color: #3B82F6 !important; /* bg-blue-500 */
+  border: 1px solid #60A5FA !important; /* border-blue-400 */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2) !important;
+}
+
+.dark a[href="/login"] {
+  background-color: #2563EB !important; /* dark:bg-blue-600 */
+  border: 1px solid #3B82F6 !important; /* dark:border-blue-500 */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Ensure theme toggle button is always visible */
+#theme-toggle-button,
+#mobile-theme-toggle-button {
+  opacity: 1 !important;
+  visibility: visible !important;
+  position: relative;
+  z-index: 10 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Ensure navbar title is always visible */
+#navbar-title,
+#navbar-title .logo-text {
+  opacity: 1 !important;
+  visibility: visible !important;
+  position: relative;
+  z-index: 10 !important;
+}
+
+/* Light mode theme toggle styling */
+#theme-toggle-button,
+#mobile-theme-toggle-button {
+  background-color: #E5E7EB !important; /* bg-gray-200 */
+  color: #1F2937 !important; /* text-gray-800 */
+  border: 1px solid #D1D5DB !important; /* border-gray-300 */
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Dark mode theme toggle styling */
+.dark #theme-toggle-button,
+.dark #mobile-theme-toggle-button {
+  background-color: #374151 !important; /* bg-gray-700 */
+  color: #FBBF24 !important; /* text-yellow-400 */
+  border: 1px solid #4B5563 !important; /* border-gray-600 */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2) !important;
+}

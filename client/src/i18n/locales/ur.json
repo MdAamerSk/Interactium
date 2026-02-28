@@ -1,0 +1,162 @@
+{
+  "app": {
+    "title": "انٹرایکٹو پیریوڈک ٹیبل",
+    "subtitle": "سمارٹ فلٹرز، لرننگ موڈ، اور ڈیٹا ویژولائزیشن کے ساتھ عناصر کی دریافت کریں"
+  },
+  "nav": {
+    "home": "ہوم",
+    "periodicTable": "پیریوڈک ٹیبل",
+    "quiz": "کوئز",
+    "flashcards": "فلیش کارڈز",
+    "visualizations": "ویژولائزیشنز",
+    "login": "لاگ ان",
+    "register": "رجسٹر",
+    "profile": "پروفائل",
+    "logout": "لاگ آؤٹ"
+  },
+  "home": {
+    "hero": {
+      "title": "عناصر کی دریافت کریں",
+      "subtitle": "پیریوڈک ٹیبل کے ذریعے ایک انٹرایکٹو سفر",
+      "cta": "دریافت شروع کریں"
+    },
+    "features": {
+      "title": "خصوصیات",
+      "interactive": {
+        "title": "انٹرایکٹو پیریوڈک ٹیبل",
+        "description": "تفصیلی معلومات اور انٹرایکٹو خصوصیات کے ساتھ عناصر کی دریافت کریں"
+      },
+      "quiz": {
+        "title": "کوئز موڈ",
+        "description": "عناصر کی خصوصیات پر کوئز کے ساتھ اپنے علم کا امتحان لیں"
+      },
+      "flashcards": {
+        "title": "فلیش کارڈ لرننگ",
+        "description": "انٹرایکٹو فلیش کارڈز کا استعمال کرتے ہوئے عناصر کا مطالعہ کریں"
+      },
+      "visualizations": {
+        "title": "ڈیٹا ویژولائزیشنز",
+        "description": "انٹرایکٹو چارٹس کے ساتھ عناصر کی خصوصیات اور رجحانات کو ویژولائز کریں"
+      }
+    }
+  },
+  "periodicTable": {
+    "search": "عناصر تلاش کریں...",
+    "filters": {
+      "title": "فلٹرز",
+      "group": "گروپ",
+      "period": "پیریڈ",
+      "category": "زمرہ",
+      "state": "حالت",
+      "reset": "فلٹرز ری سیٹ کریں"
+    },
+    "categories": {
+      "alkaliMetal": "قلوی دھات",
+      "alkalineEarthMetal": "قلوی مٹی دھات",
+      "transitionMetal": "منتقلی دھات",
+      "postTransitionMetal": "پوسٹ منتقلی دھات",
+      "metalloid": "دھات نما",
+      "nonmetal": "غیر دھات",
+      "halogen": "ہیلوجن",
+      "nobleGas": "نوبل گیس",
+      "lanthanide": "لینتھنائیڈ",
+      "actinide": "ایکٹینائیڈ"
+    },
+    "states": {
+      "solid": "ٹھوس",
+      "liquid": "مائع",
+      "gas": "گیس"
+    },
+    "elementDetails": {
+      "atomicNumber": "جوہری نمبر",
+      "atomicMass": "جوہری وزن",
+      "category": "زمرہ",
+      "group": "گروپ",
+      "period": "پیریڈ",
+      "block": "بلاک",
+      "state": "حالت",
+      "electronConfiguration": "الیکٹران ترتیب",
+      "electronegativity": "برقی منفیت",
+      "atomicRadius": "جوہری رداس",
+      "ionizationEnergy": "آئنائزیشن توانائی",
+      "density": "کثافت",
+      "meltingPoint": "پگھلنے کا نقطہ",
+      "boilingPoint": "ابلنے کا نقطہ",
+      "discoveryYear": "دریافت کا سال",
+      "discoveredBy": "دریافت کنندہ"
+    }
+  },
+  "quiz": {
+    "title": "عناصر کوئز",
+    "start": "کوئز شروع کریں",
+    "next": "اگلا سوال",
+    "submit": "جواب جمع کریں",
+    "finish": "کوئز ختم کریں",
+    "score": "آپ کا سکور: {{score}}%",
+    "correct": "درست!",
+    "incorrect": "غلط!",
+    "tryAgain": "دوبارہ کوشش کریں",
+    "loading": "سوالات لوڈ ہو رہے ہیں..."
+  },
+  "flashcards": {
+    "title": "عناصر فلیش کارڈز",
+    "start": "سیکھنا شروع کریں",
+    "next": "اگلا کارڈ",
+    "previous": "پچھلا کارڈ",
+    "flip": "کارڈ پلٹیں",
+    "loading": "فلیش کارڈز لوڈ ہو رہے ہیں..."
+  },
+  "visualizations": {
+    "title": "عناصر ڈیٹا ویژولائزیشنز",
+    "atomicRadius": "جوہری رداس بمقابلہ گروپ",
+    "electronegativity": "پیریڈز میں برقی منفیت کا رجحان",
+    "elementTypes": "عناصر کی اقسام کی تقسیم",
+    "loading": "ڈیٹا لوڈ ہو رہا ہے..."
+  },
+  "auth": {
+    "login": {
+      "title": "لاگ ان",
+      "email": "ای میل",
+      "password": "پاس ورڈ",
+      "submit": "لاگ ان",
+      "noAccount": "اکاؤنٹ نہیں ہے؟",
+      "register": "یہاں رجسٹر کریں"
+    },
+    "register": {
+      "title": "رجسٹر",
+      "username": "یوزر نیم",
+      "email": "ای میل",
+      "password": "پاس ورڈ",
+      "confirmPassword": "پاس ورڈ کی تصدیق کریں",
+      "submit": "رجسٹر",
+      "haveAccount": "پہلے سے اکاؤنٹ ہے؟",
+      "login": "یہاں لاگ ان کریں"
+    }
+  },
+  "profile": {
+    "title": "صارف پروفائل",
+    "preferences": {
+      "title": "ترجیحات",
+      "theme": "تھیم",
+      "language": "زبان",
+      "save": "ترجیحات محفوظ کریں"
+    },
+    "quizHistory": {
+      "title": "کوئز ہسٹری",
+      "date": "تاریخ",
+      "score": "سکور",
+      "type": "قسم",
+      "noHistory": "ابھی تک کوئی کوئز ہسٹری نہیں"
+    }
+  },
+  "common": {
+    "loading": "لوڈ ہو رہا ہے...",
+    "error": "ایک خرابی پیش آئی",
+    "retry": "دوبارہ کوشش کریں",
+    "save": "محفوظ کریں",
+    "cancel": "منسوخ کریں",
+    "close": "بند کریں",
+    "yes": "ہاں",
+    "no": "نہیں"
+  }
+}

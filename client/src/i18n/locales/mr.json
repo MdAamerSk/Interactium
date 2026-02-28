@@ -1,0 +1,162 @@
+{
+  "app": {
+    "title": "इंटरॅक्टिव्ह आवर्त सारणी",
+    "subtitle": "स्मार्ट फिल्टर, लर्निंग मोड आणि डेटा व्हिज्युअलायझेशनसह मूलद्रव्यांचा शोध घ्या"
+  },
+  "nav": {
+    "home": "होम",
+    "periodicTable": "आवर्त सारणी",
+    "quiz": "क्विझ",
+    "flashcards": "फ्लॅशकार्ड्स",
+    "visualizations": "व्हिज्युअलायझेशन",
+    "login": "लॉगिन",
+    "register": "नोंदणी",
+    "profile": "प्रोफाइल",
+    "logout": "लॉगआउट"
+  },
+  "home": {
+    "hero": {
+      "title": "मूलद्रव्यांचा शोध घ्या",
+      "subtitle": "आवर्त सारणीतून एक इंटरॅक्टिव्ह प्रवास",
+      "cta": "शोध सुरू करा"
+    },
+    "features": {
+      "title": "वैशिष्ट्ये",
+      "interactive": {
+        "title": "इंटरॅक्टिव्ह आवर्त सारणी",
+        "description": "तपशीलवार माहिती आणि इंटरॅक्टिव्ह वैशिष्ट्यांसह मूलद्रव्यांचा शोध घ्या"
+      },
+      "quiz": {
+        "title": "क्विझ मोड",
+        "description": "मूलद्रव्य गुणधर्मांवर क्विझसह आपल्या ज्ञानाची चाचणी घ्या"
+      },
+      "flashcards": {
+        "title": "फ्लॅशकार्ड लर्निंग",
+        "description": "इंटरॅक्टिव्ह फ्लॅशकार्ड्स वापरून मूलद्रव्यांचा अभ्यास करा"
+      },
+      "visualizations": {
+        "title": "डेटा व्हिज्युअलायझेशन",
+        "description": "इंटरॅक्टिव्ह चार्ट्ससह मूलद्रव्य गुणधर्म आणि ट्रेंड्स व्हिज्युअलाइझ करा"
+      }
+    }
+  },
+  "periodicTable": {
+    "search": "मूलद्रव्ये शोधा...",
+    "filters": {
+      "title": "फिल्टर्स",
+      "group": "गट",
+      "period": "आवर्त",
+      "category": "श्रेणी",
+      "state": "अवस्था",
+      "reset": "फिल्टर्स रीसेट करा"
+    },
+    "categories": {
+      "alkaliMetal": "क्षारीय धातू",
+      "alkalineEarthMetal": "क्षारीय मृदा धातू",
+      "transitionMetal": "संक्रमण धातू",
+      "postTransitionMetal": "पोस्ट-संक्रमण धातू",
+      "metalloid": "धातुभासी",
+      "nonmetal": "अधातू",
+      "halogen": "हॅलोजन",
+      "nobleGas": "नोबल वायू",
+      "lanthanide": "लॅन्थेनाइड",
+      "actinide": "ॲक्टिनाइड"
+    },
+    "states": {
+      "solid": "घन",
+      "liquid": "द्रव",
+      "gas": "वायू"
+    },
+    "elementDetails": {
+      "atomicNumber": "अणुक्रमांक",
+      "atomicMass": "अणुभार",
+      "category": "श्रेणी",
+      "group": "गट",
+      "period": "आवर्त",
+      "block": "ब्लॉक",
+      "state": "अवस्था",
+      "electronConfiguration": "इलेक्ट्रॉन रचना",
+      "electronegativity": "विद्युतऋणता",
+      "atomicRadius": "अणुत्रिज्या",
+      "ionizationEnergy": "आयनीकरण ऊर्जा",
+      "density": "घनता",
+      "meltingPoint": "द्रवणांक",
+      "boilingPoint": "उत्कलनांक",
+      "discoveryYear": "शोध वर्ष",
+      "discoveredBy": "शोधकर्ता"
+    }
+  },
+  "quiz": {
+    "title": "मूलद्रव्य क्विझ",
+    "start": "क्विझ सुरू करा",
+    "next": "पुढील प्रश्न",
+    "submit": "उत्तर सबमिट करा",
+    "finish": "क्विझ संपवा",
+    "score": "तुमचा स्कोअर: {{score}}%",
+    "correct": "बरोबर!",
+    "incorrect": "चूक!",
+    "tryAgain": "पुन्हा प्रयत्न करा",
+    "loading": "प्रश्न लोड होत आहेत..."
+  },
+  "flashcards": {
+    "title": "मूलद्रव्य फ्लॅशकार्ड्स",
+    "start": "शिकणे सुरू करा",
+    "next": "पुढील कार्ड",
+    "previous": "मागील कार्ड",
+    "flip": "कार्ड फ्लिप करा",
+    "loading": "फ्लॅशकार्ड्स लोड होत आहेत..."
+  },
+  "visualizations": {
+    "title": "मूलद्रव्य डेटा व्हिज्युअलायझेशन",
+    "atomicRadius": "अणुत्रिज्या विरुद्ध गट",
+    "electronegativity": "आवर्तांमध्ये विद्युतऋणता ट्रेंड",
+    "elementTypes": "मूलद्रव्य प्रकारांचे वितरण",
+    "loading": "डेटा लोड होत आहे..."
+  },
+  "auth": {
+    "login": {
+      "title": "लॉगिन",
+      "email": "ईमेल",
+      "password": "पासवर्ड",
+      "submit": "लॉगिन",
+      "noAccount": "खाते नाही?",
+      "register": "येथे नोंदणी करा"
+    },
+    "register": {
+      "title": "नोंदणी",
+      "username": "युझरनेम",
+      "email": "ईमेल",
+      "password": "पासवर्ड",
+      "confirmPassword": "पासवर्डची पुष्टी करा",
+      "submit": "नोंदणी",
+      "haveAccount": "आधीपासून खाते आहे?",
+      "login": "येथे लॉगिन करा"
+    }
+  },
+  "profile": {
+    "title": "वापरकर्ता प्रोफाइल",
+    "preferences": {
+      "title": "प्राधान्ये",
+      "theme": "थीम",
+      "language": "भाषा",
+      "save": "प्राधान्ये जतन करा"
+    },
+    "quizHistory": {
+      "title": "क्विझ इतिहास",
+      "date": "तारीख",
+      "score": "स्कोअर",
+      "type": "प्रकार",
+      "noHistory": "अद्याप कोणताही क्विझ इतिहास नाही"
+    }
+  },
+  "common": {
+    "loading": "लोड होत आहे...",
+    "error": "एक त्रुटी आली",
+    "retry": "पुन्हा प्रयत्न करा",
+    "save": "जतन करा",
+    "cancel": "रद्द करा",
+    "close": "बंद करा",
+    "yes": "होय",
+    "no": "नाही"
+  }
+}

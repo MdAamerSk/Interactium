@@ -1,0 +1,331 @@
+{
+  "app": {
+    "title": "Interactive Periodic Table",
+    "subtitle": "Explore elements with smart filters, learning mode, and data visualization"
+  },
+  "nav": {
+    "home": "Home",
+    "periodicTable": "Periodic Table",
+    "quiz": "Quiz",
+    "flashcards": "Flashcards",
+    "visualizations": "Visualizations",
+    "login": "Login",
+    "register": "Register",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "home": {
+    "hero": {
+      "title": "Explore the Elements",
+      "subtitle": "An interactive journey through the periodic table",
+      "cta": "Start Exploring"
+    },
+    "features": {
+      "title": "Features",
+      "interactive": {
+        "title": "Interactive Periodic Table",
+        "description": "Explore elements with detailed information and interactive features"
+      },
+      "quiz": {
+        "title": "Quiz Mode",
+        "description": "Test your knowledge with quizzes on element properties"
+      },
+      "flashcards": {
+        "title": "Flashcard Learning",
+        "description": "Study elements using interactive flashcards"
+      },
+      "visualizations": {
+        "title": "Data Visualizations",
+        "description": "Visualize element properties and trends with interactive charts"
+      }
+    }
+  },
+  "periodicTable": {
+    "title": "Interactive Periodic Table",
+    "search": "Search elements...",
+    "compareElements": "Compare Elements",
+    "noElementsToCompare": "No elements selected for comparison. Add elements by clicking the compare button in the element details.",
+    "compare": {
+      "title": "Compare Elements",
+      "clearAll": "Clear All",
+      "noElements": "No elements selected for comparison.",
+      "addElements": "Add Elements",
+      "tabs": {
+        "properties": "Properties",
+        "chart": "Chart"
+      },
+      "details": "Details"
+    },
+    "filters": {
+      "title": "Filters",
+      "group": "Group",
+      "period": "Period",
+      "category": "Category",
+      "state": "State",
+      "reset": "Reset Filters"
+    },
+    "categories": {
+      "alkaliMetal": "Alkali Metal",
+      "alkalineEarthMetal": "Alkaline Earth Metal",
+      "transitionMetal": "Transition Metal",
+      "postTransitionMetal": "Post-Transition Metal",
+      "metalloid": "Metalloid",
+      "nonmetal": "Nonmetal",
+      "halogen": "Halogen",
+      "nobleGas": "Noble Gas",
+      "lanthanide": "Lanthanide",
+      "actinide": "Actinide"
+    },
+    "states": {
+      "solid": "Solid",
+      "liquid": "Liquid",
+      "gas": "Gas"
+    },
+    "elementDetails": {
+      "basicProperties": "Basic Properties",
+      "physicalProperties": "Physical Properties",
+      "atomicProperties": "Atomic Properties",
+      "history": "History",
+      "image": "Image",
+      "source": "Source",
+      "property": "Property",
+      "atomicNumber": "Atomic Number",
+      "atomicMass": "Atomic Mass",
+      "category": "Category",
+      "group": "Group",
+      "period": "Period",
+      "block": "Block",
+      "state": "State",
+      "appearance": "Appearance",
+      "electronConfiguration": "Electron Configuration",
+      "electronegativity": "Electronegativity",
+      "atomicRadius": "Atomic Radius",
+      "ionizationEnergy": "Ionization Energy",
+      "electronAffinity": "Electron Affinity",
+      "density": "Density",
+      "meltingPoint": "Melting Point",
+      "boilingPoint": "Boiling Point",
+      "molarHeat": "Molar Heat",
+      "discoveryYear": "Discovery Year",
+      "discoveredBy": "Discovered By",
+      "namedBy": "Named By"
+    },
+    "accessibility": {
+      "oneElementFound": "1 element found matching your search criteria",
+      "elementsFound": "{{count}} elements found matching your search criteria",
+      "elementSelected": "Element {{name}} selected. Press Enter to view details",
+      "filterApplied": "Filter applied: {{filter}} is {{value}}",
+      "filtersCleared": "All filters have been cleared",
+      "compareAdded": "Added {{name}} to comparison list",
+      "compareRemoved": "Removed {{name}} from comparison list",
+      "compareCleared": "Comparison list cleared",
+      "modalOpened": "Element details modal opened",
+      "modalClosed": "Element details modal closed",
+      "favoriteAdded": "Added {{name}} to favorites",
+      "favoriteRemoved": "Removed {{name}} from favorites"
+    }
+  },
+  "quiz": {
+    "title": "Element Quiz",
+    "start": "Start Quiz",
+    "next": "Next Question",
+    "submit": "Submit Answer",
+    "finish": "Finish Quiz",
+    "score": "Your Score: {{score}}%",
+    "correct": "Correct!",
+    "incorrect": "Incorrect!",
+    "tryAgain": "Try Again",
+    "loading": "Loading questions...",
+    "question": "Question",
+    "results": "Quiz Results",
+    "correctAnswers": "correct answers out of",
+    "totalQuestions": "questions",
+    "saveResults": "Save Results",
+    "loginToSave": "Login to Save Results",
+    "accessibility": {
+      "quizStarted": "Quiz started with {{count}} questions",
+      "optionSelected": "Option {{option}} selected",
+      "correctAnswer": "Correct answer!",
+      "incorrectAnswer": "Incorrect. The correct answer is {{correct}}",
+      "quizCompleted": "Quiz completed. You scored {{score}} out of {{total}}",
+      "quizRestarted": "Quiz has been restarted",
+      "loginRequired": "You need to log in to save your results",
+      "savingResults": "Saving your quiz results",
+      "resultsSaved": "Quiz results have been saved successfully"
+    }
+  },
+  "flashcards": {
+    "title": "Element Flashcards",
+    "start": "Start Learning",
+    "next": "Next Card",
+    "previous": "Previous Card",
+    "flip": "Flip Card",
+    "loading": "Loading flashcards...",
+    "card": "Card",
+    "elementSymbol": "Element Symbol",
+    "elementName": "Element Name",
+    "tapToFlip": "Tap to flip",
+    "restart": "Start Over",
+    "accessibility": {
+      "learningStarted": "Started learning with {{count}} flashcards",
+      "cardFlipped": "Card flipped to {{side}} side: {{content}}",
+      "cardChanged": "Card {{current}} of {{total}}, showing symbol {{symbol}}",
+      "cardInfo": "Card {{current}} of {{total}}, {{side}} side showing: {{content}}",
+      "learningReset": "Flashcards have been reset",
+      "lastCard": "This is the last card",
+      "firstCard": "This is the first card"
+    }
+  },
+  "categories": {
+    "chemistry": "Chemistry",
+    "languages": "Languages",
+    "mathematics": "Mathematics",
+    "science": "Science",
+    "history": "History",
+    "geography": "Geography",
+    "arts": "Arts",
+    "technology": "Technology",
+    "other": "Other"
+  },
+  "visualizations": {
+    "title": "Element Data Visualizations",
+    "atomicRadius": "Atomic Radius vs Group",
+    "electronegativity": "Electronegativity Trend Across Periods",
+    "elementTypes": "Distribution of Element Types",
+    "loading": "Loading data...",
+    "accessibility": {
+      "tabChanged": "Switched to {{tab}} visualization",
+      "chartDescription": "Chart showing {{chart}}",
+      "dataLoading": "Loading element data for visualizations",
+      "dataLoaded": "Element data loaded successfully",
+      "dataError": "Error loading element data"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Login",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Login",
+      "noAccount": "Don't have an account?",
+      "register": "Register here",
+      "forgotPassword": "Forgot password?",
+      "rememberMe": "Remember me"
+    },
+    "register": {
+      "title": "Register",
+      "username": "Username",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "submit": "Register",
+      "haveAccount": "Already have an account?",
+      "login": "Login here",
+      "acceptTerms": "I accept the",
+      "termsLink": "Terms and Conditions",
+      "passwordStrength": {
+        "none": "None",
+        "veryWeak": "Very Weak",
+        "weak": "Weak",
+        "medium": "Medium",
+        "strong": "Strong",
+        "veryStrong": "Very Strong"
+      }
+    },
+    "validation": {
+      "usernameRequired": "Username is required",
+      "usernameTooShort": "Username must be at least 3 characters",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email address",
+      "passwordRequired": "Password is required",
+      "passwordTooShort": "Password must be at least 8 characters",
+      "passwordWeak": "Password is too weak",
+      "confirmPasswordRequired": "Please confirm your password",
+      "passwordsDoNotMatch": "Passwords do not match",
+      "termsRequired": "You must accept the terms and conditions"
+    }
+  },
+  "profile": {
+    "title": "User Profile",
+    "tabs": {
+      "profile": "Profile",
+      "preferences": "Preferences",
+      "history": "Quiz History"
+    },
+    "personalInfo": {
+      "title": "Personal Information",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "bio": "Bio",
+      "education": "Education",
+      "occupation": "Occupation",
+      "avatar": "Profile Picture",
+      "save": "Save Profile",
+      "updateAvatar": "Update Avatar",
+      "upload": "Upload",
+      "selectFile": "Select Image File",
+      "fileSelected": "File selected",
+      "dragDropHint": "Drag and drop an image here, or click to select",
+      "avatarUpdated": "Profile picture updated successfully",
+      "profileUpdated": "Profile updated successfully"
+    },
+    "preferences": {
+      "title": "Preferences",
+      "theme": "Theme",
+      "language": "Language",
+      "save": "Save Preferences",
+      "preferencesUpdated": "Preferences updated successfully"
+    },
+    "quizHistory": {
+      "title": "Quiz History",
+      "date": "Date",
+      "score": "Score",
+      "type": "Type",
+      "noHistory": "No quiz history yet",
+      "downloadHistory": "Download History",
+      "viewDetails": "View Details"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "save": "Save",
+    "saving": "Saving...",
+    "create": "Create",
+    "cancel": "Cancel",
+    "close": "Close",
+    "clear": "Clear",
+    "yes": "Yes",
+    "no": "No",
+    "all": "All",
+    "clickForMore": "Click for more details",
+    "addToFavorites": "Add to favorites",
+    "removeFromFavorites": "Remove from favorites",
+    "addToCompare": "Add to comparison",
+    "copyData": "Copy data",
+    "copied": "Copied!",
+    "unknown": "Unknown"
+  },
+  "accessibility": {
+    "skipToContent": "Skip to main content",
+    "darkMode": "Toggle dark mode",
+    "lightMode": "Toggle light mode",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "expandDetails": "Expand details",
+    "collapseDetails": "Collapse details",
+    "nextItem": "Next item",
+    "previousItem": "Previous item",
+    "closeModal": "Close modal",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "selectLanguage": "Select language",
+    "currentLanguage": "Current language",
+    "elementDetails": "Element details",
+    "pressEnterToSelect": "Press Enter to select",
+    "pressEscToClose": "Press Escape to close",
+    "reducedMotion": "Reduced motion enabled",
+    "fullMotion": "Full motion enabled"
+  }
+}
